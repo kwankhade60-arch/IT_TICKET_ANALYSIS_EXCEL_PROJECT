@@ -53,5 +53,7 @@ Focus on maintaining high customer satisfaction while reducing response time.
 🛠️ Tools & Technologies
 
 Microsoft Excel
+
 Data Modeling
+
 Data Visualization
